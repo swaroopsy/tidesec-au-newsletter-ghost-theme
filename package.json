@@ -1,0 +1,22 @@
+{
+  "name": "tidesec",
+  "description": "A minimal one-page newsletter theme for Tidesec",
+  "version": "1.0.0",
+  "engines": {
+    "ghost": ">=5.0.0"
+  },
+  "license": "MIT",
+  "config": {
+    "posts_per_page": 1,
+    "image_sizes": {}
+  },
+  "author": {
+    "name": "Tidesec",
+    "email": "author@tidesec.au"
+  },
+  "keywords": [
+    "ghost-theme",
+    "newsletter",
+    "minimal"
+  ]
+}
